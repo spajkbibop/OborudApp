@@ -1,0 +1,26 @@
+﻿<Page x:Class="OborudApp.Pages.OrderListPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:OborudApp.Pages"
+      mc:Ignorable="d" 
+      Background="AliceBlue"
+      Title="Ремонт оборудования" Height="650" Width="1024">
+
+    <Grid Margin="40">
+        <ScrollViewer VerticalScrollBarVisibility="Hidden">
+            <StackPanel x:Name="mainStack">
+            <TextBlock Text="Список всех заявок" FontWeight="Bold" FontSize="24" Margin="0,0,0,20"/>
+            <StackPanel x:Name="manageStack" Orientation="Horizontal" Margin="0,0,0,20">
+                <Button x:Name="fillTable_btn" Content="Загрузить данные" Padding="15" Margin="0,0,20,0" Click="fillTable_btn_Click"/>
+                <Button x:Name="getBack_btn" Content="Вернуться назад" Padding="15" Click="getBack_btn_Click"/>
+            </StackPanel>
+            <DataGrid x:Name="dataGridView" CanUserAddRows="False" CanUserDeleteRows="False" AutoGenerateColumns="True" MaxHeight="320" Background="Honeydew"/>
+            <Button x:Name="editOrder_btn" Content="Редактировать заявку" Padding="15" Margin="0,20,0,0" Click="editOrder_btn_Click"/>
+            <Button x:Name="deleteOrder_btn" Content="Удалить заявку" Padding="15" Margin="0,20,0,0" Click="deleteOrder_btn_Click"/>
+            <Button x:Name="refreshOrders_btn" Content="Обновить список" Padding="15" Margin="0,20,0,0" Click="refreshOrders_btn_Click"/>
+        </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

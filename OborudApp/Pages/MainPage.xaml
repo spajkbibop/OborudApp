@@ -1,0 +1,21 @@
+﻿<Page x:Class="OborudApp.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:OborudApp.Pages"
+      mc:Ignorable="d" 
+      Background="AliceBlue"
+      Title="Ремонт оборудования" Height="650" Width="1024">
+
+    <Grid x:Name="mainStack" Margin="40">
+        <ScrollViewer x:Name="mainScrollView" VerticalScrollBarVisibility="Hidden">
+            <StackPanel x:Name="mainContent" VerticalAlignment="Center">
+                <TextBlock Text="Выберите функцию" FontSize="24" FontWeight="Bold" Margin="0,0,0,25" HorizontalAlignment="Center"/>
+                <Button x:Name="getAllOrders_btn" Content="Все заявки" FontSize="18" Padding="15" FontWeight="DemiBold" Background="Beige" Click="getAllOrders_btn_Click"/>
+                <Button x:Name="addNewOrder_btn" Content="Добавить новую заявку" FontSize="18" Padding="15" Margin="0,20,0,0" FontWeight="DemiBold" Background="Beige" Click="addNewOrder_btn_Click"/>
+                <Button x:Name="getState_btn" Content="Поиск и анализ заявок" FontSize="18" Padding="15" Margin="0,20,0,0" FontWeight="DemiBold" Background="Beige" Click="getState_btn_Click"/>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>
